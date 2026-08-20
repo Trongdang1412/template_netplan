@@ -1,4 +1,4 @@
-atuo enP3p49s0
+auto enP3p49s0
 allow-hotplug enP3p49s0
 iface enP3p49s0 inet static
   address 172.28.40.200
