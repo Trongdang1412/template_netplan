@@ -1,3 +1,6 @@
+source /etc/network/interfaces.d/*
+auto lo
+iface lo inet loopback
 auto enP3p49s0
 allow-hotplug enP3p49s0
 iface enP3p49s0 inet static
